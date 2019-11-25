@@ -10,7 +10,7 @@
 #### ROUND TRIP CRAWLING DEEP LEVEL N
 `./bin/crawl -s urls/ crawlingDir N`
 
-### INVERTILINKS COMMAND FOR NUTCH AFTER FETCHING AND PARSING
+#### INVERTILINKS COMMAND FOR NUTCH AFTER FETCHING AND PARSING
 `bin/nutch invertlinks crawl/linkdb -dir crawl/segments`
 
 #### PUSH DATA INTO SOLR FROM NUTCH
